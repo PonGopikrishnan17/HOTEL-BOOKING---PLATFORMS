@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2563EB;
+  --color-secondary: #FBBF24;
+}
+
+*{
+  font-family: Outfit;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.font-playfair{
+  font-family: Playfair !important;
+}
+
+/* Google Translate Custom Styling */
+.google-translate-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.google-translate-container {
+  font-family: Outfit, sans-serif;
+}
+
+/* Style the Google Translate widget */
+.goog-te-gadget {
+  font-family: Outfit, sans-serif !important;
+  font-size: 14px !important;
+}
+
+.goog-te-gadget-simple {
+  background-color: transparent !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  border-radius: 20px !important;
+  padding: 6px 12px !important;
+  font-size: 14px !important;
+  color: white !important;
+  transition: all 0.3s ease !important;
+}
+
+.goog-te-gadget-simple:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+/* Style for when navbar is scrolled */
+.scrolled .goog-te-gadget-simple {
+  border-color: rgba(0, 0, 0, 0.3) !important;
+  color: #374151 !important;
+}
+
+.scrolled .goog-te-gadget-simple:hover {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+  border-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+.goog-te-menu-value {
+  color: inherit !important;
+}
+
+.goog-te-menu-value span {
+  color: inherit !important;
+}
+
+/* Hide Google Translate banner */
+.goog-te-banner-frame {
+  display: none !important;
+}
+
+body {
+  top: 0 !important;
+}
+
+/* Style the dropdown */
+.goog-te-combo {
+  background-color: white !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 8px !important;
+  padding: 4px 8px !important;
+  font-family: Outfit, sans-serif !important;
+  font-size: 14px !important;
+  color: #374151 !important;
+}
+
+/* Ensure Google Translate dropdown appears above navbar */
+.goog-te-menu-frame {
+  z-index: 99999 !important;
+}
+
+.goog-te-menu {
+  z-index: 99999 !important;
+}
+
+/* Fix for language selector dropdown positioning */
+.google-translate-wrapper {
+  position: relative;
+  z-index: 10000;
+}
+
+/* Style the language selection dropdown */
+.goog-te-gadget .goog-te-combo {
+  z-index: 99999 !important;
+  position: relative;
+}

@@ -1,0 +1,15 @@
+{
+  "name": "hotel-booking-platforms",
+  "version": "1.0.0",
+  "description": "Hotel booking platform with role-based authentication",
+  "private": true,
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "dev": "concurrently \"npm run client\" \"npm run server\"",
+    "client": "cd client && npm run dev",
+    "server": "cd server && npm run server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

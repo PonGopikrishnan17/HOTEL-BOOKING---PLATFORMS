@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "buildCommand": "cd ../client && npm install && npm run build",
+  "builds": [
+    {
+      "src": "server.js",
+      "use": "@vercel/node",
+      "config": {
+        "maxLambdaSize": "50mb"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/favicon.svg",
+      "dest": "/server.js"
+    },
+    {
+      "src": "/favicon.ico",
+      "dest": "/server.js"
+    },
+    {
+      "src": "/api/(.*)",
+      "dest": "/server.js"
+    },
+    {
+      "src": "/health(.*)",
+      "dest": "/server.js"
+    },
+    {
+      "src": "/test(.*)",
+      "dest": "/server.js"
+    },
+    {
+      "src": "/debug(.*)",
+      "dest": "/server.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/server.js"
+    }
+  ],
+  "env": {
+    "NODE_ENV": "production"
+  }
+}
